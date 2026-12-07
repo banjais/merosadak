@@ -4,9 +4,9 @@
   "sourceLabel": "Roads Board Nepal - Nepal Gazette Notices",
   "currency": "NPR",
   "unit": "per single entry",
-  "lastUpdated": "2026-11-30T10:24:37.953Z",
-  "fetchedAt": "2026-11-30T10:24:37.953Z",
-  "nextUpdate": "2026-12-30T10:24:37.953Z",
+  "lastUpdated": "2026-12-07T10:23:10.524Z",
+  "fetchedAt": "2026-12-07T10:23:10.524Z",
+  "nextUpdate": "2027-01-06T10:23:10.524Z",
   "note": "Rates from Nepal Gazette notices published by Roads Board Nepal. Vehicle categories: car (car/jeep/van), suv_4wd (SUV/pickup), motorbike, bus_truck (bus/truck), electric_vehicle. Rates may vary by plaza. Update when new Gazette is published.",
   "tollPlazas": [
     {
