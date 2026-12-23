@@ -1,7 +1,7 @@
 {
   "prices": {
-    "petrol": 175,
-    "diesel": 158,
+    "petrol": 197,
+    "diesel": 195,
     "electricity": 15
   },
   "source": "noc.org.np",
@@ -14,8 +14,8 @@
     "electricity": "kWh"
   },
   "regions": "Kathmandu, Pokhara, Dipayal",
-  "lastUpdated": "2026-12-22T07:02:50.267Z",
-  "fetchedAt": "2026-12-22T07:02:50.267Z",
-  "nextUpdate": "2026-12-23T07:02:50.267Z",
+  "lastUpdated": "2026-12-23T06:33:04.752Z",
+  "fetchedAt": "2026-12-23T06:33:04.752Z",
+  "nextUpdate": "2026-12-24T06:33:04.752Z",
   "note": "Rates effective from midnight NST. VAT inclusive. Prices may vary by region within 15km of depot."
 }
