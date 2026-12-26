@@ -14,8 +14,8 @@
     "electricity": "kWh"
   },
   "regions": "Kathmandu, Pokhara, Dipayal",
-  "lastUpdated": "2026-12-25T06:58:32.910Z",
-  "fetchedAt": "2026-12-25T06:58:32.910Z",
-  "nextUpdate": "2026-12-26T06:58:32.910Z",
+  "lastUpdated": "2026-12-26T06:40:08.272Z",
+  "fetchedAt": "2026-12-26T06:40:08.272Z",
+  "nextUpdate": "2026-12-27T06:40:08.272Z",
   "note": "Rates effective from midnight NST. VAT inclusive. Prices may vary by region within 15km of depot."
 }
